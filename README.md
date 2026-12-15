@@ -2,7 +2,7 @@
 
 **Long-context prefill acceleration for [NInfer](https://github.com/Neroued/ninfer) on the RTX 5090.**
 
-[Wavefill project and film](https://yunhe12x.github.io/wavefill/) · [Interactive latency comparison](https://yunhe12x.github.io/haokun12x.github.io/systems/inference/#measure)
+[Wavefill project and film](https://yunhe12x.github.io/wavefill/) · [Interactive latency comparison](https://yunhe12x.github.io/systems/inference/#measure)
 
 Wavefill is a fork of NInfer, a from-scratch C++/CUDA inference engine for Qwen3.5-family models
 on one GeForce RTX 5090. It speeds up the causal prompt attention that dominates long-prompt
