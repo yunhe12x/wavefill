@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0a0a0b">
 <meta property="og:title" content="Wavefill · 把超长上下文 prefill 优化进芯片里">
 <meta property="og:description" content="RTX 5090 上的性能边界分析与长上下文 prefill 优化：注意力内核 1.40×，agent 增量 3.42×，128k 冷启动 28.5 s。">
-<meta property="og:image" content="https://haokun12x.github.io/wavefill/assets/poster.jpg">
+<meta property="og:image" content="https://yunhe12x.github.io/wavefill/assets/poster.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Cpath d='M12 22l8 22 8-18 8 18 8-22' fill='none' stroke='%23c9a96e' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 50h40' stroke='%23c9a96e' stroke-opacity='.45' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -231,7 +231,7 @@ footer a:hover{color:var(--gold2)}
       <a class="opt" href="#waves">波次</a>
       <a href="#versus">对比</a>
       <a class="opt" href="#docs">文档</a>
-      <a href="https://github.com/haokun12x/wavefill">GitHub</a>
+      <a href="https://github.com/yunhe12x/wavefill">GitHub</a>
     </div>
   </div>
 </nav>
@@ -245,8 +245,8 @@ footer a:hover{color:var(--gold2)}
     <p class="lead">Wavefill 基于开源推理引擎 NInfer，包含一组内核优化和一份完整的性能分析。方法是：先实测硬件上限，再建立只有一两个参数的性能模型；用模型找出损失、预测收益，最后在整机上验证。目标是让 agent 超长上下文的 prefill 用满 170 个 SM 中的每一个。</p>
     <div class="ctas">
       <a class="btn primary" href="#film"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>观看影片 · 5:47</a>
-      <a class="btn" href="https://github.com/haokun12x/wavefill/blob/main/docs/wavefill/technical-report.zh-CN.md">阅读技术报告</a>
-      <a class="btn" href="https://github.com/haokun12x/wavefill">源代码</a>
+      <a class="btn" href="https://github.com/yunhe12x/wavefill/blob/main/docs/wavefill/technical-report.zh-CN.md">阅读技术报告</a>
+      <a class="btn" href="https://github.com/yunhe12x/wavefill">源代码</a>
     </div>
     <div class="figs">
       <div class="fig"><b data-count="1.40" data-dec="2">1.40<small>×</small></b><span>prefill 注意力内核<br>64k 上下文 · BF16 KV</span></div>
@@ -557,19 +557,19 @@ footer a:hover{color:var(--gold2)}
       </div>
     </div>
     <div class="docs reveal">
-      <a href="https://github.com/haokun12x/wavefill/blob/main/docs/wavefill/technical-report.zh-CN.md"><span class="k">Report · 中文</span><span class="t">技术报告</span><span class="d">从体系结构、roofline、波次量化、在线 softmax 的代数结构讲到 FP16 数值分析和功耗墙，共 12 节。</span><span class="arrow">→</span></a>
-      <a href="https://github.com/haokun12x/wavefill/blob/main/docs/wavefill/engine-comparison.zh-CN.md"><span class="k">Report · 中文</span><span class="t">同条件对比报告</span><span class="d">与 vLLM 0.27.1、SGLang 0.5.17 和上游 NInfer 的同条件对比，包括方法、模型拟合和局限性。</span><span class="arrow">→</span></a>
-      <a href="https://github.com/haokun12x/wavefill/blob/main/docs/wavefill/long-context-attention.md"><span class="k">Design · EN</span><span class="t">Long-context attention</span><span class="d">cluster split-KV 与 FP16 P·V 的设计细节、代价函数和数值验证。</span><span class="arrow">→</span></a>
-      <a href="https://github.com/haokun12x/wavefill/blob/main/docs/wavefill/nvfp4-down-gemv.md"><span class="k">Design · EN</span><span class="t">NVFP4 down-proj GEMV</span><span class="d">冷取指诊断：为什么“带宽 83%”其实是指令缓存问题。</span><span class="arrow">→</span></a>
-      <a href="https://github.com/haokun12x/wavefill/tree/main/docs/wavefill/results"><span class="k">Data</span><span class="t">原始数据</span><span class="d">峰值、带宽上限、簇驻留、算子级与整机 A/B、功耗采样、数值压力测试、sanitizer、SASS 对比、引擎对比。</span><span class="arrow">→</span></a>
-      <a href="https://github.com/haokun12x/wavefill/tree/main/tools/wavefill"><span class="k">Tools</span><span class="t">复现工具</span><span class="d">微基准、数值压力测试、agent 多轮基准和引擎对比脚本。</span><span class="arrow">→</span></a>
+      <a href="https://github.com/yunhe12x/wavefill/blob/main/docs/wavefill/technical-report.zh-CN.md"><span class="k">Report · 中文</span><span class="t">技术报告</span><span class="d">从体系结构、roofline、波次量化、在线 softmax 的代数结构讲到 FP16 数值分析和功耗墙，共 12 节。</span><span class="arrow">→</span></a>
+      <a href="https://github.com/yunhe12x/wavefill/blob/main/docs/wavefill/engine-comparison.zh-CN.md"><span class="k">Report · 中文</span><span class="t">同条件对比报告</span><span class="d">与 vLLM 0.27.1、SGLang 0.5.17 和上游 NInfer 的同条件对比，包括方法、模型拟合和局限性。</span><span class="arrow">→</span></a>
+      <a href="https://github.com/yunhe12x/wavefill/blob/main/docs/wavefill/long-context-attention.md"><span class="k">Design · EN</span><span class="t">Long-context attention</span><span class="d">cluster split-KV 与 FP16 P·V 的设计细节、代价函数和数值验证。</span><span class="arrow">→</span></a>
+      <a href="https://github.com/yunhe12x/wavefill/blob/main/docs/wavefill/nvfp4-down-gemv.md"><span class="k">Design · EN</span><span class="t">NVFP4 down-proj GEMV</span><span class="d">冷取指诊断：为什么“带宽 83%”其实是指令缓存问题。</span><span class="arrow">→</span></a>
+      <a href="https://github.com/yunhe12x/wavefill/tree/main/docs/wavefill/results"><span class="k">Data</span><span class="t">原始数据</span><span class="d">峰值、带宽上限、簇驻留、算子级与整机 A/B、功耗采样、数值压力测试、sanitizer、SASS 对比、引擎对比。</span><span class="arrow">→</span></a>
+      <a href="https://github.com/yunhe12x/wavefill/tree/main/tools/wavefill"><span class="k">Tools</span><span class="t">复现工具</span><span class="d">微基准、数值压力测试、agent 多轮基准和引擎对比脚本。</span><span class="arrow">→</span></a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div>Wavefill · <a href="https://github.com/haokun12x/wavefill">github.com/haokun12x/wavefill</a> · Apache-2.0</div>
+    <div>Wavefill · <a href="https://github.com/yunhe12x/wavefill">github.com/yunhe12x/wavefill</a> · Apache-2.0</div>
     <div>基于 <a href="https://github.com/Neroued/ninfer">NInfer</a> 的分支，非上游项目的官方作品 · 开发过程借助 Claude Code</div>
   </div>
 </footer>
@@ -609,7 +609,7 @@ window.WAVEFILL_VERSUS = {
     ]
   },
   note: `<p><strong>设置。</strong>vLLM 显式使用 BF16 KV（FlashAttention 2）。它的默认 <span class="mono">--kv-cache-dtype auto</span> 会按 checkpoint 选 FP8 KV（FlashInfer），那样反而更慢：冷启动 4.55 / 12.01 / 36.0 s。vLLM 的 FlashInfer FP4 自动调优在 32 GB 显存上会 OOM，所以关闭了。SGLang 的 <span class="mono">mem-fraction-static</span> 设为 0.94，0.97 会 OOM。</p>
-<p><strong>局限。</strong>只测了单请求。多请求并发吞吐是 vLLM 和 SGLang 的设计重点，这次没有涉及。冷启动每点测 2 次，单轮每格 3 轮；同一引擎重复测量之间的差异在 1% 以内。完整的方法、模型拟合和讨论见<a class="gold" href="https://github.com/haokun12x/wavefill/blob/main/docs/wavefill/engine-comparison.zh-CN.md">同条件对比报告</a>。</p>`
+<p><strong>局限。</strong>只测了单请求。多请求并发吞吐是 vLLM 和 SGLang 的设计重点，这次没有涉及。冷启动每点测 2 次，单轮每格 3 轮；同一引擎重复测量之间的差异在 1% 以内。完整的方法、模型拟合和讨论见<a class="gold" href="https://github.com/yunhe12x/wavefill/blob/main/docs/wavefill/engine-comparison.zh-CN.md">同条件对比报告</a>。</p>`
 };
 </script>
 <script>
